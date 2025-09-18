@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Message - Mr Jamshidvand Taha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Creator: Mr Jamshidvand Taha</h1>
+    </header>
+    <main>
+        <div class="form-container">
+            <form id="lastNameForm">
+                <label for="lastName">Enter your last name:</label>
+                <input type="text" id="lastName" name="lastName" required>
+                <button type="submit">Submit</button>
+            </form>
+            <form id="messageForm" style="display:none;">
+                <label for="personalMessage">Enter a message for yourself:</label>
+                <input type="text" id="personalMessage" name="personalMessage" required>
+                <button type="submit">Save Message</button>
+            </form>
+            <div id="showMessage" style="display:none;"></div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
